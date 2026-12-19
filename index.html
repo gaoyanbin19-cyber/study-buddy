@@ -15,9 +15,9 @@
 <section class="demo-section" id="demo"><div class="wrap section"><div class="section-head"><div><span class="eyebrow">INTERACTIVE DEMO</span><h2>Give it a turn.</h2></div><p>Watch the real Arduino prototype, then explore the interaction without any hardware.</p></div>
 <div class="video-showcase">
   <div class="video-stage">
-    <video id="prototypeVideo" controls playsinline preload="metadata" poster="media/demo-poster.jpg" aria-label="Original Study Buddy Arduino prototype demonstration">
-      <source src="media/study-buddy-demo.mp4" type="video/mp4">
-      Your browser does not support video playback. <a href="media/study-buddy-demo.mp4" download>Download the video.</a>
+    <video id="prototypeVideo" controls playsinline preload="metadata" poster="demo-poster.jpg" aria-label="Original Study Buddy Arduino prototype demonstration">
+      <source src="study-buddy-demo.mp4" type="video/mp4">
+      Your browser does not support video playback. <a href="study-buddy-demo.mp4" download>Download the video.</a>
     </video>
   </div>
   <div class="video-details">
@@ -30,7 +30,7 @@
       <button type="button" data-video-time="12"><span>0:12</span><strong>Adjust intensity</strong><small>Turning the knob increases distortion and glow</small></button>
       <button type="button" data-video-time="27"><span>0:27</span><strong>Hardware close-up</strong><small>Arduino, potentiometer and push button</small></button>
     </div>
-    <a class="video-download" href="media/study-buddy-demo.mp4" download>Download the demo video</a>
+    <a class="video-download" href="study-buddy-demo.mp4" download>Download the demo video</a>
   </div>
 </div>
 <div class="simulation-heading"><h3>Try it yourself</h3><p>Use the simulated controls below.</p></div>
@@ -40,8 +40,8 @@
 512,0
 840,1</code></pre></article><article><h3>Creative coding</h3><p>The original p5.js project uses extruded text, custom vertex displacement, metallic shading and bloom filters. A smoothed input controls intensity, while a button press toggles the mode.</p></article></div></div></section>
 <section class="wrap section" id="process"><div class="section-head"><div><span class="eyebrow">DESIGN PROCESS</span><h2>Built through experiments.</h2></div><p>From a 3D visual identity to a physical interactive prototype.</p></div><div class="process-grid"><div class="timeline"><article><div class="step-dot"></div><h3>Design the identity</h3><p>I created the Study Buddy lettering and SB symbol using p5.js, with waves, metallic color and glow.</p></article><article><div class="step-dot"></div><h3>Connect the hardware</h3><p>I wired the potentiometer and button to Arduino and tested their values in the Serial Monitor.</p></article><article><div class="step-dot"></div><h3>Combine the systems</h3><p>I connected Arduino to the browser, first testing a simple circle, then applying the input to the 3D logo.</p></article><article><div class="step-dot"></div><h3>Refine the prototype</h3><p>I separated the knob and button functions and kept the final version simple, without the optional LED.</p></article></div><div class="photo-grid real-photos">
-<figure class="project-photo"><img src="images/hardware.jpg" alt="Actual SparkFun RedBoard, breadboard, blue potentiometer, yellow push button and connecting wires" loading="lazy"><figcaption><strong>Physical controller</strong><span>Frame from the prototype demonstration · 0:27</span></figcaption></figure>
-<figure class="project-photo"><img src="images/screen.jpg" alt="The actual Study Buddy p5.js 3D logo displaying green Focus Mode" loading="lazy"><figcaption><strong>Working p5.js visual</strong><span>Frame from the prototype demonstration · 0:06</span></figcaption></figure>
+<figure class="project-photo"><img src="hardware.jpg" alt="Actual SparkFun RedBoard, breadboard, blue potentiometer, yellow push button and connecting wires" loading="lazy"><figcaption><strong>Physical controller</strong><span>Frame from the prototype demonstration · 0:27</span></figcaption></figure>
+<figure class="project-photo"><img src="screen.jpg" alt="The actual Study Buddy p5.js 3D logo displaying green Focus Mode" loading="lazy"><figcaption><strong>Working p5.js visual</strong><span>Frame from the prototype demonstration · 0:06</span></figcaption></figure>
 </div></div></section>
 <section class="reflection-section" id="reflection"><div class="wrap section reflection"><div><span class="eyebrow">REFLECTION</span><h2>Learning by making.</h2><p class="reflection-lead">“This project helped me understand how physical objects and digital design can work together.”</p></div><div class="prose"><p>The most challenging part was connecting the physical components and making the Arduino communicate with p5.js. Testing each component separately helped me understand where the problems were.</p><p>I learned how to turn real input into visual feedback, and how to make a design more interactive. In the future, I would like to build a finished controller enclosure and explore more ways to personalize the study experience.</p><p class="signature">Yanbin Gao <span>· Project designer</span></p></div></div></section>
 </main><footer class="wrap footer"><div><a class="brand" href="#home"><span class="mark">SB</span> STUDY BUDDY</a><p>Creative technology project · Yanbin Gao</p></div><div class="footer-links"><a href="#home">Back to top</a><a href="StudyBuddy-source.zip" download>Download source</a></div></footer>
